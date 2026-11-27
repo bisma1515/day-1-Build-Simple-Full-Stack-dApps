@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Avalanche Wallet Connect</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="container">
-      <p style="text-align: center; color: #888; font-size: 12px; margin-bottom: 20px;">
-        <strong>Nama:</strong> Rubisma Baruna Cakra | <strong>NIM:</strong> 241011400920
-      </p>
-      
-      <h1>❄️ Avalanche dApp</h1>
-      <p class="subtitle">Connect Wallet (Core Wallet)</p>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avalanche dApp — Wallet Connect</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Avalanche dApp</h1>
+      <p class="subtitle">Wallet Connect — Avalanche Fuji Testnet</p>
 
-      <button id="connectBtn">Connect Wallet</button>
+      <p id="status" class="status">Not Connected</p>
 
-      <div class="card">
-        <p><strong>Status:</strong> <span id="status">Not Connected</span></p>
-        <p><strong>Wallet Address:</strong></p>
-        <p id="address">-</p>
+      <div class="info">
+        <p><strong>Wallet Address:</strong> <span id="walletAddress">-</span></p>
         <p><strong>Network:</strong> <span id="network">-</span></p>
         <p><strong>Balance:</strong> <span id="balance">-</span> AVAX</p>
       </div>
-    </div>
 
-    <script src="script.js"></script>
-  </body>
+      <div class="actions">
+        <button id="connectBtn" class="btn btn-primary" type="button">Connect Wallet</button>
+        <button id="switchBtn" class="btn btn-switch" type="button">Switch to Fuji</button>
+        <button id="disconnectBtn" class="btn btn-secondary" type="button" disabled>Disconnect</button>
+      </div>
+
+      <p class="hint">Membutuhkan Core Wallet (atau wallet EVM lain) dan jaringan Avalanche Fuji Testnet (chainId 0xa869).</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
